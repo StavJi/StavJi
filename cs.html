@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jiří Stavělík, vývojář firmwaru a hardwaru</title>
+<meta name="description" content="Vyvíjím elektronická zařízení od schématu a desky až po firmware. V práci dělám řídicí a vážicí systémy pro chov drůbeže, doma audio elektroniku, digitronové hodiny a domácí automatizaci.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside><div class="in">
+<img class="me" src="img/foto.jpg" width="160" height="160" alt="Jiří Stavělík">
+<h1>Jiří Stavělík</h1>
+<p class="role">Vývojář firmwaru a hardwaru</p>
+<p class="soft">Olomoucko</p>
+<ul>
+<li><a href="https://github.com/StavJi">GitHub</a></li>
+<li><a href="https://www.printables.com/@Stavji_969817">Printables</a></li>
+<li><a href="index.html" lang="en" hreflang="en">English</a></li>
+</ul>
+<nav class="sec"><ul><li><a href="#projects">Projekty</a></li><li><a href="#experience">Zkušenosti</a></li><li><a href="#education">Vzdělání</a></li><li><a href="#skills">Dovednosti</a></li></ul></nav>
+</div></aside>
+<main>
+<p class="lead">Vyvíjím elektronická zařízení od schématu a desky až po firmware. V práci dělám řídicí a vážicí systémy pro chov drůbeže, doma audio elektroniku, digitronové hodiny a domácí automatizaci.</p>
+
+<h2 id="projects">Projekty</h2>
+<h3>Audio předzesilovač</h3>
+<a href="https://github.com/StavJi/PreAmpCtrl"><img src="img/preamp.jpg" width="1200" height="850" alt="Vnitřek hotového předzesilovače"></a>
+<p>Předzesilovač s reléovým atenuátorem. Řídicí deska, přepínač vstupů a zdroj jsou můj vlastní návrh.</p>
+<dl>
+<div class="row"><dt><a href="https://github.com/StavJi/PreAmpCtrl">PreAmpCtrl</a></dt><dd>Řídicí deska a její firmware v C++20 pro STM32F103: enkodéry, Apple Remote, režim spánku, logika testovaná na PC</dd></div>
+<div class="row"><dt><a href="https://github.com/StavJi/input_selector">input_selector</a></dt><dd>Stereofonní přepínač tří vstupů s reléovým atenuátorem, 0 až −62 dB po 2 dB</dd></div>
+<div class="row"><dt><a href="https://github.com/StavJi/PreAmpPSU">PreAmpPSU</a></dt><dd>Síťový zdroj s pohotovostním režimem</dd></div>
+</dl>
+<h3>Digitronové hodiny</h3>
+<div class="cl">
+<a href="https://github.com/StavJi/Nixie_Clock_ZM1080"><img src="img/nixie_zm1080.jpg" width="800" height="600" alt="Digitronové hodiny: ZM1080">ZM1080</a>
+<a href="https://github.com/StavJi/Nixie_Clock_Z574M"><img src="img/nixie_z574m.jpg" width="800" height="600" alt="Digitronové hodiny: Z574M">Z574M</a>
+<a href="https://github.com/StavJi/Nixie_Clock_IN12"><img src="img/nixie_in12.jpg" width="800" height="600" alt="Digitronové hodiny: IN-12">IN-12</a>
+<a href="https://github.com/StavJi/Nixie_Clock_SingleTube"><img src="img/nixie_single.jpg" width="800" height="600" alt="Digitronové hodiny: Jedna digitronka">Jedna digitronka</a>
+</div>
+<p>Hodiny s IN-12 mají firmware v C++17 pro ATmega328P, napsaný bez knihoven Arduino. K hodinám s jednou digitronkou patří <a href="https://github.com/StavJi/Nixie_Clock_SW">aplikace pro Windows</a> v C#.</p>
+<h3>Základní deska dronu</h3>
+<p>Moje poslední hardwarová práce: základní deska dronu pro světelné show s pěti mikrokontroléry STM32, RTK GPS, CAN, USB a SD kartou. Dělal jsem hlavně hardware, firmware je ArduPilot. Návrh není veřejný.</p>
+<h3>Další projekty</h3>
+<dl>
+<div class="row"><dt><a href="https://github.com/StavJi/water_level_sensor">water_level_sensor</a></dt><dd>Snímač hladiny vody a ovládání čerpadla pro závlahu, ESP32 s ethernetem</dd></div>
+<div class="row"><dt><a href="https://github.com/StavJi/can-parser">can-parser</a></dt><dd>Aplikace v Pythonu, která dekóduje zprávy J1939 ze záznamů sběrnice CAN</dd></div>
+<div class="row"><dt><a href="https://github.com/StavJi/PlasickaKun">PlasickaKun</a></dt><dd>Ultrazvuková plašička kun, C++ na STM32G031</dd></div>
+<div class="row"><dt><a href="https://github.com/StavJi/AmpThermalProtection">AmpThermalProtection</a></dt><dd>Analogová teplotní ochrana autozesilovače</dd></div>
+<div class="row"><dt><a href="https://github.com/StavJi/Lattice_DEV_kit">Lattice_DEV_kit</a></dt><dd>Vývojová deska s obvodem Lattice MachXO2</dd></div>
+<div class="row"><dt><a href="https://github.com/StavJi/esphome-nibe-gateway">esphome-nibe-gateway</a></dt><dd>Konfigurace ESPHome, která připojí tepelné čerpadlo NIBE k Home Assistantu</dd></div>
+</dl>
+<h3>3D tisk</h3>
+<p>Najdeš mě i na <a href="https://www.printables.com/@Stavji_969817">Printables</a>.</p>
+
+<h2 id="experience">Zkušenosti</h2>
+<div class="job"><div class="soft">2020 – dosud</div><div><h3>Vývojář firmwaru</h3><p>VEIT Electronics</p><ul><li>Řídicí systém, který udržuje stabilní prostředí při přepravě jednodenních kuřat: nové jednotky na sběrnici CAN, dvojité chlazení a jeho řízení</li><li>Systémy pro vážení drůbeže: údržba, nové funkce, aktualizace firmwaru z aplikace na PC, třídění kuřat podle hmotnosti</li><li>Hardware a firmware pro stroj na třídění kuřat</li><li>Technické zadání a koordinace vývoje s externí firmou</li></ul></div></div>
+<div class="job"><div class="soft">2017 – 2019</div><div><h3>Software Test Engineer</h3><p>Honeywell</p><ul><li>Automatizovaný testovací software pro letecké produkty, hlavně satelitní komunikaci (SATCOM)</li><li>Integrace přímo u zákazníka v Ottawě</li></ul></div></div>
+<div class="job"><div class="soft">2014 – 2015</div><div><h3>Programátor PLC, stáž</h3><p>SSI Schäfer</p><ul><li>Vývoj skladového systému</li></ul></div></div>
+
+<h2 id="education">Vzdělání</h2>
+<p>Vysoké učení technické v Brně, automatizační a měřicí technika</p>
+<dl>
+<div class="row"><dt>2015 – 2017</dt><dd>Magisterský titul</dd></div>
+<div class="row"><dt>2012 – 2015</dt><dd>Bakalářský titul</dd></div>
+</dl>
+
+<h2 id="skills">Dovednosti</h2>
+<dl>
+<div class="row"><dt>Programování</dt><dd>C, C++, Python, základy C#</dd></div>
+<div class="row"><dt>Firmware</dt><dd>STM32, AVR, ESP32, FreeRTOS, STM32CubeIDE, Atmel Studio</dd></div>
+<div class="row"><dt>Hardware</dt><dd>Schémata a návrh desek v EAGLE a EasyEDA, práce s osciloskopem, generátory a audio analyzátorem</dd></div>
+<div class="row"><dt>Sběrnice</dt><dd>CAN, J1939, RS-485, RS-232, UART, SPI, I²C, 1-Wire, ARINC 429, AISG</dd></div>
+<div class="row"><dt>Nástroje</dt><dd>Git, Bitbucket, Jira, Visual Studio</dd></div>
+<div class="row"><dt>Základy</dt><dd>Fusion 360, SolidWorks; dříve i NI TestStand, LabVIEW a LabWindows/CVI</dd></div>
+<div class="row"><dt>Jazyky</dt><dd>čeština (rodilý mluvčí), angličtina (dobrá)</dd></div>
+</dl>
+</main>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jiří Stavělík, firmware and hardware developer</title>
+<meta name="description" content="I develop electronic devices from the schematic and PCB to the firmware. At work I build control and weighing systems for poultry farming. At home it is audio electronics, nixie clocks and home automation.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside><div class="in">
+<img class="me" src="img/foto.jpg" width="160" height="160" alt="Jiří Stavělík">
+<h1>Jiří Stavělík</h1>
+<p class="role">Firmware and hardware developer</p>
+<p class="soft">Olomouc area, Czech Republic</p>
+<ul>
+<li><a href="https://github.com/StavJi">GitHub</a></li>
+<li><a href="https://www.printables.com/@Stavji_969817">Printables</a></li>
+<li><a href="cs.html" lang="cs" hreflang="cs">Česky</a></li>
+</ul>
+<nav class="sec"><ul><li><a href="#projects">Projects</a></li><li><a href="#experience">Experience</a></li><li><a href="#education">Education</a></li><li><a href="#skills">Skills</a></li></ul></nav>
+</div></aside>
+<main>
+<p class="lead">I develop electronic devices from the schematic and PCB to the firmware. At work I build control and weighing systems for poultry farming. At home it is audio electronics, nixie clocks and home automation.</p>
+
+<h2 id="projects">Projects</h2>
+<h3>Audio preamplifier</h3>
+<a href="https://github.com/StavJi/PreAmpCtrl"><img src="img/preamp.jpg" width="1200" height="850" alt="Inside of the finished preamplifier"></a>
+<p>A preamplifier with a relay attenuator. The control board, input selector and power supply are my own design.</p>
+<dl>
+<div class="row"><dt><a href="https://github.com/StavJi/PreAmpCtrl">PreAmpCtrl</a></dt><dd>Control board and its C++20 firmware for STM32F103: encoders, Apple Remote, sleep mode, logic tested on a PC</dd></div>
+<div class="row"><dt><a href="https://github.com/StavJi/input_selector">input_selector</a></dt><dd>Three-input stereo selector with a relay attenuator, 0 to −62 dB in 2 dB steps</dd></div>
+<div class="row"><dt><a href="https://github.com/StavJi/PreAmpPSU">PreAmpPSU</a></dt><dd>Mains power supply with a standby mode</dd></div>
+</dl>
+<h3>Nixie clocks</h3>
+<div class="cl">
+<a href="https://github.com/StavJi/Nixie_Clock_ZM1080"><img src="img/nixie_zm1080.jpg" width="800" height="600" alt="Nixie clock: ZM1080">ZM1080</a>
+<a href="https://github.com/StavJi/Nixie_Clock_Z574M"><img src="img/nixie_z574m.jpg" width="800" height="600" alt="Nixie clock: Z574M">Z574M</a>
+<a href="https://github.com/StavJi/Nixie_Clock_IN12"><img src="img/nixie_in12.jpg" width="800" height="600" alt="Nixie clock: IN-12">IN-12</a>
+<a href="https://github.com/StavJi/Nixie_Clock_SingleTube"><img src="img/nixie_single.jpg" width="800" height="600" alt="Nixie clock: Single tube">Single tube</a>
+</div>
+<p>The IN-12 clock runs C++17 firmware for ATmega328P, written without the Arduino libraries. The single-tube clock has its own <a href="https://github.com/StavJi/Nixie_Clock_SW">Windows app</a> in C#.</p>
+<h3>Drone mainboard</h3>
+<p>My latest hardware work: a mainboard for a light show drone with five STM32 microcontrollers, RTK GPS, CAN, USB and an SD card. I worked mainly on the hardware, the firmware is ArduPilot. The design is not public.</p>
+<h3>More projects</h3>
+<dl>
+<div class="row"><dt><a href="https://github.com/StavJi/water_level_sensor">water_level_sensor</a></dt><dd>Water level sensor and pump control for garden irrigation, ESP32 with Ethernet</dd></div>
+<div class="row"><dt><a href="https://github.com/StavJi/can-parser">can-parser</a></dt><dd>Python application that decodes J1939 messages from CAN bus logs</dd></div>
+<div class="row"><dt><a href="https://github.com/StavJi/PlasickaKun">PlasickaKun</a></dt><dd>Ultrasonic marten repeller, C++ on STM32G031</dd></div>
+<div class="row"><dt><a href="https://github.com/StavJi/AmpThermalProtection">AmpThermalProtection</a></dt><dd>Analog thermal protection for a car amplifier</dd></div>
+<div class="row"><dt><a href="https://github.com/StavJi/Lattice_DEV_kit">Lattice_DEV_kit</a></dt><dd>Development board for the Lattice MachXO2</dd></div>
+<div class="row"><dt><a href="https://github.com/StavJi/esphome-nibe-gateway">esphome-nibe-gateway</a></dt><dd>ESPHome configuration connecting a NIBE heat pump to Home Assistant</dd></div>
+</dl>
+<h3>3D printing</h3>
+<p>You can also find me on <a href="https://www.printables.com/@Stavji_969817">Printables</a>.</p>
+
+<h2 id="experience">Experience</h2>
+<div class="job"><div class="soft">2020 – present</div><div><h3>Firmware Developer</h3><p>VEIT Electronics</p><ul><li>Control system that keeps a stable environment while day-old chicks are transported: new units on the CAN bus, dual cooling and its control logic</li><li>Poultry weighing systems: maintenance, new features, firmware update from a PC application, sorting chicks by weight</li><li>Hardware and firmware for a chick sorting machine</li><li>Technical specifications and coordination of development with an external company</li></ul></div></div>
+<div class="job"><div class="soft">2017 – 2019</div><div><h3>Software Test Engineer</h3><p>Honeywell</p><ul><li>Automated test software for aerospace products, mainly satellite communication (SATCOM)</li><li>Integration at the customer's site in Ottawa</li></ul></div></div>
+<div class="job"><div class="soft">2014 – 2015</div><div><h3>PLC Programmer, traineeship</h3><p>SSI Schäfer</p><ul><li>Development of a storage system</li></ul></div></div>
+
+<h2 id="education">Education</h2>
+<p>Brno University of Technology, Automation and Measurement</p>
+<dl>
+<div class="row"><dt>2015 – 2017</dt><dd>Master's degree</dd></div>
+<div class="row"><dt>2012 – 2015</dt><dd>Bachelor's degree</dd></div>
+</dl>
+
+<h2 id="skills">Skills</h2>
+<dl>
+<div class="row"><dt>Programming</dt><dd>C, C++, Python, basics of C#</dd></div>
+<div class="row"><dt>Firmware</dt><dd>STM32, AVR, ESP32, FreeRTOS, STM32CubeIDE, Atmel Studio</dd></div>
+<div class="row"><dt>Hardware</dt><dd>Schematics and PCB design in EAGLE and EasyEDA, work with an oscilloscope, generators and an audio analyzer</dd></div>
+<div class="row"><dt>Buses</dt><dd>CAN, J1939, RS-485, RS-232, UART, SPI, I²C, 1-Wire, ARINC 429, AISG</dd></div>
+<div class="row"><dt>Tools</dt><dd>Git, Bitbucket, Jira, Visual Studio</dd></div>
+<div class="row"><dt>Basics</dt><dd>Fusion 360, SolidWorks; earlier also NI TestStand, LabVIEW and LabWindows/CVI</dd></div>
+<div class="row"><dt>Languages</dt><dd>Czech (native), English (good)</dd></div>
+</dl>
+</main>
+</body>
+</html>

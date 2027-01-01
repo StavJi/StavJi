@@ -4,8 +4,7 @@
 
 **Firmware developer and hardware designer from the Olomouc area, Czech Republic**
 
-I develop embedded devices from the schematic and PCB to the firmware. At work I build control and weighing systems
-for poultry farming. At home it is audio electronics, nixie clocks and home automation.
+I develop embedded devices from the schematic and PCB to the firmware. At work I develop firmware for STM32 microcontrollers and embedded Linux. At home it is audio electronics, nixie clocks and home automation.
 
 [Website](https://stavji.github.io/StavJi/) · [Printables](https://www.printables.com/@Stavji_969817) · [Česky](README.cs.md)
 
@@ -48,7 +47,11 @@ an SD card. I worked mainly on the hardware, the firmware is ArduPilot. The desi
 
 ## Work experience
 
-**Firmware Developer, VEIT Electronics** · 2020 – present
+**Firmware Developer, URC Systems** · 2026 – present
+
+- Firmware for small STM32 microcontrollers and embedded Linux
+
+**Firmware Developer, VEIT Electronics** · 2020 – 2026
 
 - Control system that keeps a stable environment while day-old chicks are transported: new units on the CAN bus,
   dual cooling and its control logic
@@ -74,7 +77,7 @@ an SD card. I worked mainly on the hardware, the firmware is ArduPilot. The desi
 | | |
 |---|---|
 | **Languages** | C, C++, Python, basics of C# |
-| **Firmware** | STM32, AVR, ESP32, FreeRTOS, STM32CubeIDE, Atmel Studio |
+| **Firmware** | STM32, AVR, ESP32, FreeRTOS, embedded Linux, STM32CubeIDE, Atmel Studio |
 | **Hardware** | schematics and PCB design in EAGLE and EasyEDA, work with an oscilloscope, generators and an audio analyzer |
 | **Buses** | CAN, J1939, RS-485, RS-232, UART, SPI, I²C, 1-Wire, ARINC 429, AISG |
 | **Tools** | Git, Bitbucket, Jira, Visual Studio |

@@ -4,8 +4,7 @@
 
 **Vývojář firmwaru a návrhář hardwaru z Olomoucka**
 
-Vyvíjím elektronická zařízení od schématu a desky až po firmware. V práci dělám řídicí a vážicí systémy pro chov
-drůbeže, doma audio elektroniku, digitronové hodiny a domácí automatizaci.
+Vyvíjím elektronická zařízení od schématu a desky až po firmware. V práci dělám firmware pro mikrokontroléry STM32 a embedded Linux, doma audio elektroniku, digitronové hodiny a domácí automatizaci.
 
 [Web](https://stavji.github.io/StavJi/cs.html) · [Printables](https://www.printables.com/@Stavji_969817) · [English](README.md)
 
@@ -48,7 +47,11 @@ a SD kartou. Dělal jsem hlavně hardware, firmware je ArduPilot. Návrh není v
 
 ## Pracovní zkušenosti
 
-**Vývojář firmwaru, VEIT Electronics** · 2020 – dosud
+**Vývojář firmwaru, URC Systems** · 2026 – dosud
+
+- Firmware pro malé mikrokontroléry STM32 i embedded Linux
+
+**Vývojář firmwaru, VEIT Electronics** · 2020 – 2026
 
 - Řídicí systém, který udržuje stabilní prostředí při přepravě jednodenních kuřat: nové jednotky na sběrnici CAN,
   dvojité chlazení a jeho řízení
@@ -74,7 +77,7 @@ a SD kartou. Dělal jsem hlavně hardware, firmware je ArduPilot. Návrh není v
 | | |
 |---|---|
 | **Programování** | C, C++, Python, základy C# |
-| **Firmware** | STM32, AVR, ESP32, FreeRTOS, STM32CubeIDE, Atmel Studio |
+| **Firmware** | STM32, AVR, ESP32, FreeRTOS, embedded Linux, STM32CubeIDE, Atmel Studio |
 | **Hardware** | schémata a návrh desek v EAGLE a EasyEDA, práce s osciloskopem, generátory a audio analyzátorem |
 | **Sběrnice** | CAN, J1939, RS-485, RS-232, UART, SPI, I²C, 1-Wire, ARINC 429, AISG |
 | **Nástroje** | Git, Bitbucket, Jira, Visual Studio |
